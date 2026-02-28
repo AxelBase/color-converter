@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="../../AxelLab-Logo.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="../../_app/immutable/entry/start.CqlKgG9O.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BnuCczUZ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Df-WV7gQ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D_os5tId.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.CQtJ9phb.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/UZzxJZkr.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BwJqx3Or.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BOTc7EIe.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/w83gFGj4.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.BFkA8AXv.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/PZjw_WFd.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/vMjuJOR7.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Cap_GdxK.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/C_UrD0X8.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/8.C_2Idozl.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/W_ocS3Ke.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BfbRsoKS.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BQs9fFl7.js" rel="modulepreload">
+		<!--1li990r--><meta name="description" content="Why input validation is essential for color pickers and how it prevents frustration in HEX, RGB, and HSL."/><!----><title>Input Validation and Error Handling | AxelBase Blog</title>
+		<link href="../../_app/immutable/assets/0.7YY1gsPt.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/8.Dm0YAa5q.css" rel="stylesheet">
+  </head>
+  <body data-bs-theme="light">
+    <div style="display: contents"><!--[--><!--[--><!--[--><header class="fixed-top px-3 py-3" style="z-index: 1050;"><nav class="container glass-card rounded-pill px-4 py-2 d-flex justify-content-between align-items-center"><div class="d-flex align-items-center gap-2 gap-md-3"><a href="../../" class="d-flex align-items-center text-decoration-none logo-group svelte-12qhfyh"><img src="../../AxelLab-Logo.ico" alt="Logo" class="navbar-logo svelte-12qhfyh"/> <span class="brand-text d-none d-sm-inline ms-2 svelte-12qhfyh">AxelBase</span></a> <div class="position-relative"><button class="bmac-button d-flex align-items-center gap-2 text-white border-0 px-3 px-md-4 py-2 rounded-pill shadow-sm svelte-12qhfyh" aria-label="Support options"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2,21V19H20V21H2M20,8V5H4V8H20M20,10H4V13C4,14.38 4.5,15.63 5.31,16.58L11.64,19H12.36L18.69,16.58C19.5,15.63 20,14.38 20,13V10M16,2H8V4H16V2Z"></path></svg> <span class="d-none d-md-inline fw-semibold">Buy me a Coffee</span> <span class="d-md-none fw-semibold">Coffee</span></button> <!--[!--><!--]--></div> <button class="btn-theme svelte-12qhfyh" aria-label="Toggle Theme"><i class="bi bi-brightness-high-fill sun-icon svelte-12qhfyh"></i> <i class="bi bi-moon-stars-fill moon-icon svelte-12qhfyh"></i></button></div> <ul class="d-none d-lg-flex align-items-center gap-4 m-0 list-unstyled"><li><a class="nav-link-fancy svelte-12qhfyh" href="../../">Home</a></li> <li><a class="nav-link-fancy svelte-12qhfyh" href="../../#about">About</a></li> <li><a class="nav-link-fancy svelte-12qhfyh" href="../../#how-to">How to use</a></li> <li><a class="nav-link-fancy svelte-12qhfyh" href="../../#faq">FAQ</a></li> <li><a class="btn btn-primary" href="../../blog">Blog</a></li></ul></nav></header> <main class="container" style="padding-top: 100px; padding-bottom: 100px;"><!--[--><!--[--><div class="progress-container fixed-top" style="height: 4px; z-index: 1060; top: 0;"><div class="progress-bar" style="width: 0%; height: 100%; background: var(--color-accent); transition: width 0.1s ease;"></div></div> <div class="container py-5 mt-5"><div class="row justify-content-center"><div class="col-lg-8"><nav class="mb-4" aria-label="breadcrumb"><ol class="breadcrumb glass-card px-3 py-2 rounded-pill d-inline-flex"><li class="breadcrumb-item"><a href="../../blog" class="text-decoration-none text-muted">Blog</a></li> <li class="breadcrumb-item active text-accent fw-bold svelte-1li990r" aria-current="page">Validation</li></ol></nav> <header class="mb-5"><h1 class="display-4 fw-bold mb-3">Input Validation &amp; Error Handling</h1> <div class="d-flex align-items-center gap-3 text-muted"><div class="post-avatar svelte-1li990r">AB</div> <div><p class="mb-0 fw-bold text-main svelte-1li990r">AxelBase Team</p> <small>Published: March 1, 2026 • 5 min read</small></div></div></header> <article class="glass-card p-4 p-md-5 prose-custom svelte-1li990r"><p class="lead">Allowing free input is convenient, but without proper validation, small mistakes can lead to broken results. 
+          Our utility checks every value you enter to ensure it falls within acceptable ranges.</p> <h2 class="text-accent mt-5 mb-3 svelte-1li990r">The Rules of the Range</h2> <p>Each color model has its own "physical" limits. Validation ensures that the math behind the scenes 
+          doesn't try to calculate a color that doesn't exist.</p> <div class="table-responsive my-4"><table class="table glass-table svelte-1li990r"><thead><tr><th class="svelte-1li990r">Format</th><th class="svelte-1li990r">Valid Range</th><th class="svelte-1li990r">Common Error</th></tr></thead><tbody><tr><td class="svelte-1li990r"><strong>HEX</strong></td><td class="svelte-1li990r">0-9, A-F (6 chars)</td><td class="svelte-1li990r">Invalid characters (e.g., #G12345)</td></tr><tr><td class="svelte-1li990r"><strong>RGB</strong></td><td class="svelte-1li990r">0 to 255 per channel</td><td class="svelte-1li990r">Out of range (e.g., Red: 300)</td></tr><tr><td class="svelte-1li990r"><strong>HSL</strong></td><td class="svelte-1li990r">H: 0-360°, S/L: 0-100%</td><td class="svelte-1li990r">Non-numeric saturation</td></tr></tbody></table></div> <h2 class="text-accent mt-5 mb-3 svelte-1li990r">How Errors Are Communicated</h2> <p>When an invalid value is detected, the interface provides immediate feedback. Rather than crashing 
+          or showing a black square, the tool maintains the <strong>last known good color</strong>.</p> <div class="tip-box my-4 svelte-1li990r"><h5 class="fw-bold"><i class="bi bi-shield-lock-fill me-2"></i>Forgiving Design</h5> <p class="mb-0 small">This approach lets you experiment without fear. If you type a typo like <code>FF000</code> instead 
+            of <code>FF0000</code>, the tool waits for the sixth character before updating, keeping your 
+            workflow fluid and frustration-free.</p></div> <h2 class="text-accent mt-5 mb-3 svelte-1li990r">Why This Matters</h2> <p>Validation turns potential frustration into immediate guidance. For beginners, it acts as a tutorial 
+          on how color models work. For pros, it's a safety net during fast copy-pasting. By handling invalid 
+          states gracefully, we keep the focus where it belongs: on color exploration.</p> <p class="italic-note mt-5 text-center text-muted svelte-1li990r">The following post will explain how visual previews make color decisions more intuitive.</p></article> <div class="text-center mt-5"><a href="../../blog" class="btn btn-outline-accent rounded-pill px-4 svelte-1li990r"><i class="bi bi-arrow-left me-2"></i> Back to Blog</a></div></div></div></div><!--]--><!--]--></main> <footer class="releative p-3" style="z-index: 1000; pointer-events: none;"><div class="container glass-card rounded-pill px-4 py-2 d-flex flex-column flex-md-row justify-content-between align-items-center shadow-sm" style="pointer-events: auto;"><p class="m-0 small text-muted">© 2026 AxelBase Color Picker and Converter</p> <div class="d-flex gap-3 small"><a href="../../privacy" class="text-decoration-none text-muted hover-accent svelte-12qhfyh">Privacy</a> <a href="../../terms" class="text-decoration-none text-muted hover-accent svelte-12qhfyh">Terms</a></div></div></footer><!--]--><!--]--> <!--[!--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_dd2f25 = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/color-converter"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.CqlKgG9O.js"),
+						import("../../_app/immutable/entry/app.CQtJ9phb.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 8],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
